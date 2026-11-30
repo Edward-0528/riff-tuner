@@ -1,4 +1,4 @@
-package com.example.riff_tuner
+package com.edward.rifftuner
 
 import io.flutter.embedding.android.FlutterActivity
 
